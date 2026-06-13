@@ -1,21 +1,21 @@
 const vehicles = [
   {
     name: 'Fiat Mobi',
-    category: 'Econômico',
+    category: 'Bronze',
     price: 89,
     features: ['Ar-condicionado', '5 portas', 'Ideal cidade'],
     color: 'from-slate-100 to-slate-200',
   },
   {
     name: 'VW T-Cross',
-    category: 'Intermediário',
+    category: 'Prata',
     price: 129,
     features: ['Multimídia', 'Câmera ré', 'Porta-malas amplo'],
     color: 'from-blue-50 to-blue-100',
   },
   {
     name: 'Jeep Compass',
-    category: 'SUV Família',
+    category: 'Ouro',
     price: 189,
     features: ['Espaço pet', '7 airbags', 'Perfeito viagens'],
     color: 'from-orange-50 to-orange-100',
@@ -23,7 +23,7 @@ const vehicles = [
   },
   {
     name: 'BMW 320i',
-    category: 'Premium',
+    category: 'Diamante',
     price: 279,
     features: ['Couro', 'Piloto automático', 'Executivo'],
     color: 'from-navy-900/5 to-navy-800/10',
