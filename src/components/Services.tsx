@@ -4,13 +4,15 @@ const vehicles = [
     category: 'Bronze',
     price: 89,
     features: ['Ar-condicionado', '5 portas', 'Ideal cidade'],
+    image: '/images/veiculo-mobi.jpg',
     color: 'from-slate-100 to-slate-200',
   },
   {
-    name: 'VW T-Cross',
+    name: 'Volkswagen T-Cross',
     category: 'Prata',
     price: 129,
     features: ['Multimídia', 'Câmera ré', 'Porta-malas amplo'],
+    image: '/images/veiculo-tcross.jpg',
     color: 'from-blue-50 to-blue-100',
   },
   {
@@ -18,6 +20,7 @@ const vehicles = [
     category: 'Ouro',
     price: 189,
     features: ['Espaço pet', '7 airbags', 'Perfeito viagens'],
+    image: '/images/veiculo-compass.jpg',
     color: 'from-orange-50 to-orange-100',
     highlight: true,
   },
@@ -26,6 +29,7 @@ const vehicles = [
     category: 'Diamante',
     price: 279,
     features: ['Couro', 'Piloto automático', 'Executivo'],
+    image: '/images/veiculo-bmw.jpg',
     color: 'from-navy-900/5 to-navy-800/10',
   },
 ]
@@ -60,10 +64,12 @@ export default function Services() {
                   Mais popular
                 </span>
               )}
-              <div className={`h-36 bg-gradient-to-br ${vehicle.color} flex items-center justify-center`}>
-                <svg className="w-24 h-16 text-navy-800/30" viewBox="0 0 120 60" fill="currentColor">
-                  <path d="M10 35h8l3-10h38l4 10h35l5-12H25l-3-8H10v20zm5 12a8 8 0 110-16 8 8 0 010 16zm70 0a8 8 0 110-16 8 8 0 010 16z" />
-                </svg>
+              <div className={`relative h-36 overflow-hidden bg-gradient-to-br ${vehicle.color}`}>
+                <img
+                  src={vehicle.image}
+                  alt={`${vehicle.name} — locação ${vehicle.category}`}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="p-5">
                 <span className="text-xs font-semibold text-orange-500 uppercase">{vehicle.category}</span>
