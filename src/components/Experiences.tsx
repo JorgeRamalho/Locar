@@ -19,7 +19,7 @@ const experiences = [
     title: 'Viagens de negócios',
     description:
       'Sedans premium e executivos para impressionar clientes. Wi-Fi móvel e motoristas corporativos disponíveis.',
-    image: '/images/hero-familia-ferias.png',
+    image: '/images/frota-leilao.png',
     icon: '💼',
     tag: 'Corporativo',
   },

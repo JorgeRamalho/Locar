@@ -76,7 +76,7 @@ export default function FleetTriage() {
 
           <div className="relative">
             <img
-              src="/images/frota-leilao.png"
+              src="/images/hero-familia-ferias.png"
               alt="Triagem profissional de frota"
               className="rounded-2xl shadow-2xl w-full object-cover"
             />
