@@ -2,7 +2,7 @@
 
 🌐 ## Website Link do projeto online: https://locar-three.vercel.app/
 
-📂 ## Repositório: https://github.com//JorgeRamalho/Locar
+📂 ## Repositório: https://github.com//JorgeRamalho/Locar.git
 
 💻 ## Tecnologias
 Html Css JavaScript React Typescript Node.js 📲 ## Funcionalidades
