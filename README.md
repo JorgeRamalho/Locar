@@ -1,4 +1,4 @@
-📌 ## Locar - Mobilidade com credibilidade
+📌 ## Locar 🚙 - Mobilidade com credibilidade
 
 🌐 ## Website Link do projeto online: https://locar-three.vercel.app/
 
